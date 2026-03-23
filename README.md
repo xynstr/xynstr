@@ -1,16 +1,13 @@
-## Hi there 👋
+# xynstr
 
-<!--
-**xynstr/xynstr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building things on the internet.
 
-Here are some ideas to get you started:
+- focus: automation, agents, infra
+- stack: typescript, python, node, react
+- interests: systems, tooling, weird ideas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+selected work:
+- AION – autonomous agent system for running complex tasks
+
+elsewhere:
+- more links on request
